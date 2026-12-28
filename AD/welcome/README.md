@@ -101,6 +101,102 @@ PASS='newP@ssword2022'
 	TUSER=svc_ca
 TUSER=svc_web
 
+#### 
+
+```
+certipy-ad find -u "$USER@$DOMAIN" -p "$PASS" -dc-ip $IP -vulnerable -stdout
+Certipy v5.1.0 - by Oliver Lyak (ly4k)
+
+[*] Finding certificate templates
+[*] Found 34 certificate templates
+[*] Finding certificate authorities
+[*] Found 1 certificate authority
+[*] Found 12 enabled certificate templates
+[*] Finding issuance policies
+[*] Found 17 issuance policies
+[*] Found 0 OIDs linked to templates
+[*] Retrieving CA configuration for 'WELCOME-CA' via RRP
+[!] Failed to connect to remote registry. Service should be starting now. Trying again...
+[*] Successfully retrieved CA configuration for 'WELCOME-CA'
+[*] Checking web enrollment for CA 'WELCOME-CA' @ 'DC01.WELCOME.local'
+[!] Error checking web enrollment: timed out
+[!] Use -debug to print a stacktrace
+[!] Error checking web enrollment: timed out
+[!] Use -debug to print a stacktrace
+[*] Enumeration output:
+Certificate Authorities
+  0
+    CA Name                             : WELCOME-CA
+    DNS Name                            : DC01.WELCOME.local
+    Certificate Subject                 : CN=WELCOME-CA, DC=WELCOME, DC=local
+    Certificate Serial Number           : 6E7A025A45F4E6A14E1F08B77737AFD9
+    Certificate Validity Start          : 2025-09-13 16:39:33+00:00
+    Certificate Validity End            : 2030-09-13 16:49:33+00:00
+    Web Enrollment
+      HTTP
+        Enabled                         : False
+      HTTPS
+        Enabled                         : False
+    User Specified SAN                  : Disabled
+    Request Disposition                 : Issue
+    Enforce Encryption for Requests     : Enabled
+    Active Policy                       : CertificateAuthority_MicrosoftDefault.Policy
+    Permissions
+      Owner                             : WELCOME.LOCAL\Administrators
+      Access Rights
+        ManageCa                        : WELCOME.LOCAL\Administrators
+                                          WELCOME.LOCAL\Domain Admins
+                                          WELCOME.LOCAL\Enterprise Admins
+        ManageCertificates              : WELCOME.LOCAL\Administrators
+                                          WELCOME.LOCAL\Domain Admins
+                                          WELCOME.LOCAL\Enterprise Admins
+        Enroll                          : WELCOME.LOCAL\Authenticated Users
+Certificate Templates
+  0
+    Template Name                       : Welcome-Template
+    Display Name                        : Welcome-Template
+    Certificate Authorities             : WELCOME-CA
+    Enabled                             : True
+    Client Authentication               : True
+    Enrollment Agent                    : False
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : True
+    Certificate Name Flag               : EnrolleeSuppliesSubject
+    Enrollment Flag                     : PublishToDs
+    Extended Key Usage                  : Server Authentication
+                                          Client Authentication
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 2
+    Validity Period                     : 1 year
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 2048
+    Template Created                    : 2025-09-14T03:12:52+00:00
+    Template Last Modified              : 2025-10-30T02:19:35+00:00
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : WELCOME.LOCAL\svc ca
+                                          WELCOME.LOCAL\Domain Admins
+                                          WELCOME.LOCAL\Enterprise Admins
+      Object Control Permissions
+        Owner                           : WELCOME.LOCAL\Administrator
+        Full Control Principals         : WELCOME.LOCAL\Domain Admins
+                                          WELCOME.LOCAL\Enterprise Admins
+        Write Owner Principals          : WELCOME.LOCAL\Domain Admins
+                                          WELCOME.LOCAL\Enterprise Admins
+        Write Dacl Principals           : WELCOME.LOCAL\Domain Admins
+                                          WELCOME.LOCAL\Enterprise Admins
+        Write Property Enroll           : WELCOME.LOCAL\Domain Admins
+                                          WELCOME.LOCAL\Enterprise Admins
+    [+] User Enrollable Principals      : WELCOME.LOCAL\svc ca
+    [!] Vulnerabilities
+      ESC1                              : Enrollee supplies subject and template allows client authentication.
+      ESC17                             : Enrollee supplies subject and template allows server authentication.
+    [*] Remarks
+      ESC17                             : Other prerequisites may be required for this to be exploitable. See the wiki for more details.
+
+```
 ## Initial Access 
 ## Privilege Escalation 
 ## Post Exploitation 
