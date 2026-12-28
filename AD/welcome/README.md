@@ -80,7 +80,7 @@ DOMAIN=WELCOME.local
 IP=10.0.30.53
 USER=a.harris
 PASS='Welcome2025!@'
-
+TUSER=l.park
 ### Pivot 
 
 ![](assets/Pasted%20image%2020261228204402.png)

