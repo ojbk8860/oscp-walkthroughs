@@ -12,7 +12,12 @@ IP=
 USER=
 PASS=
 
-## Enumeration 
+## Enumeration
+
+### Nmap 
+```
+
+```
 
 ## Initial Access 
 ## Privilege Escalation 
