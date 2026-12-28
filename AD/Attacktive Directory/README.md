@@ -7,10 +7,10 @@
 Disclaimer: This writeup is for my personal learning record only. Please kindly forgive any mistaken content. If there is any infringement, please contact me immediately and I will remove it.
 
 
-DOMAIN=spookysec.local
-IP=10.48.128.14
-USER=
-PASS=
+DOMAIN=spookysec.local  
+IP=10.48.128.14  
+USER=  
+PASS=  
 
 ## Enumeration 
 ### Nmap
@@ -60,8 +60,10 @@ Host script results:
 
 ```
 
-### enum4linux
+### Enum4linux
 
+
+### NetExec
 
 ```
 ┌──(kali㉿kali)-[~]
