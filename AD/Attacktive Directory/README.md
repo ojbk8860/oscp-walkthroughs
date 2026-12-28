@@ -60,8 +60,10 @@ Host script results:
 
 ```
 
-### Enum4linux
+### Kerbrute
+```
 
+```
 
 ### NetExec
 
