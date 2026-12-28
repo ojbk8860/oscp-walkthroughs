@@ -2130,8 +2130,8 @@ Get-DomainComputer | select dnshostname,msds-allowedtodelegateto
 
 ### 26. ADCS!
 
-certipy-ad find -u '$USER@$DOMAIN' -p "$PASS" -dc-ip $IP
-certipy-ad find -u '$USER@$DOMAIN' -p "$PASS" -dc-ip $IP -vulnerable
+certipy-ad find -u "$USER@$DOMAIN" -p "$PASS" -dc-ip $IP
+certipy-ad find -u "$USER@$DOMAIN" -p "$PASS" -dc-ip $IP -vulnerable
 
 
 ### 27. DOMAIN CONTROLLER / NTDS!

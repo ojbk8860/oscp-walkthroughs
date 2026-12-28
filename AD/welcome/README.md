@@ -98,7 +98,7 @@ DOMAIN=WELCOME.local
 IP=10.0.30.53
 USER=i.park
 PASS='newP@ssword2022'
-TUSER=svc_ca
+	TUSER=svc_ca
 TUSER=svc_web
 
 ## Initial Access 
