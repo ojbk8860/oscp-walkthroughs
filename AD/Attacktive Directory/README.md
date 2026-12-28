@@ -7,11 +7,6 @@
 Disclaimer: This writeup is for my personal learning record only. Please kindly forgive any mistaken content. If there is any infringement, please contact me immediately and I will remove it.
 
 
-DOMAIN=spookysec.local 
-IP=10.48.149.208
-USER=svc-admin
-PASS=management2005
-
 ## Enumeration 
 ### Nmap
 
