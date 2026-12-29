@@ -217,6 +217,3 @@ SeIncreaseWorkingSetPrivilege Increase a process working set Enabled
 ## Privilege Escalation 
 
 
-## Flags 
-## Summary 
-## References
