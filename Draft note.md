@@ -1320,7 +1320,10 @@ NOTE: Prioritize unusual, old or third-party software and then investigate its c
 
 ipconfig /all
 route print
-netstat -ano                            ----if Found PID , use next command,    | findstr LISTENING
+netstat -ano                            ----if Found PID , use next command,    | findstr 
+
+netstat -ano | findstr LISTENING
+LISTENING
 tasklist /FI "PID eq 789"               /fi           只用于 `tasklist`、`taskkill`
 	e.g.	Image Name       PID
 		=====================
