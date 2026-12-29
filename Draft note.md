@@ -189,6 +189,10 @@ Start-Process .\agent.exe -ArgumentList "-connect 192.168.45.152:11601","-ignore
 │   │   ssh -N -L 8080:172.17.0.2:8080 aubreanna@10.49.162.139
 │   │    ssh -N -L <自己>:127.0.0.1 :<目标> aubreanna@10.49.162.139
 
+socat.exe  
+
+socat.exe TCP-LISTEN:9000,fork TCP:INTERNAL_MSSQL_IP:1433
+
 
 │   ├── Access Internal Service
 	│   │   http://127.0.0.1:<自己>
