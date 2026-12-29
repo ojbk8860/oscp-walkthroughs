@@ -223,3 +223,8 @@ reg save hklm\system system
 impacket-secretsdump -sam sam -system system local
 ```
 
+**Result:** The hashes for local users, including the `Administrator` account, are dumped. While the local administrator account is disabled, the hash itself can be used in a **password reuse** attack against other accounts in the domain.
+
+From BloodHound, I knew 
+
+![](assets/Pasted%20image%2020261229204533.png)
