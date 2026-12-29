@@ -178,7 +178,10 @@ IP=10.113.181.188
 USER=TABATHA_BRITT
 PASS=marlboro
 
+#### Check it's right with BH
+![](assets/Pasted%20image%2020261229181146.png)
 
+**For the rest part , I thing it's kind of out of the space for OSCP**
 
 ## Privilege Escalation 
 
