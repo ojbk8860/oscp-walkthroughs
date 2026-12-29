@@ -98,6 +98,46 @@ PASS='NewPass123!'
 ## Initial Access 
 
 ## Post Exploitation 
+
+#### Find Pivot Listening Port 1433 MSSQL
+
+```
+vil-WinRM* PS C:\Users\alice.wonderland\desktop> netstat -ano | findstr LISTENING
+  TCP    0.0.0.0:88             0.0.0.0:0              LISTENING       668
+  TCP    0.0.0.0:135            0.0.0.0:0              LISTENING       916
+  TCP    0.0.0.0:389            0.0.0.0:0              LISTENING       668
+  TCP    0.0.0.0:445            0.0.0.0:0              LISTENING       4
+  TCP    0.0.0.0:464            0.0.0.0:0              LISTENING       668
+  TCP    0.0.0.0:593            0.0.0.0:0              LISTENING       916
+  TCP    0.0.0.0:636            0.0.0.0:0              LISTENING       668
+  TCP    0.0.0.0:3268           0.0.0.0:0              LISTENING       668
+  TCP    0.0.0.0:3269           0.0.0.0:0              LISTENING       668
+  TCP    0.0.0.0:3389           0.0.0.0:0              LISTENING       396
+  TCP    0.0.0.0:5985           0.0.0.0:0              LISTENING       4
+  TCP    0.0.0.0:9389           0.0.0.0:0              LISTENING       3380
+  TCP    0.0.0.0:47001          0.0.0.0:0              LISTENING       4
+  TCP    0.0.0.0:49664          0.0.0.0:0              LISTENING       668
+  TCP    0.0.0.0:49665          0.0.0.0:0              LISTENING       564
+  TCP    0.0.0.0:49666          0.0.0.0:0              LISTENING       1220
+  TCP    0.0.0.0:49667          0.0.0.0:0              LISTENING       668
+  TCP    0.0.0.0:49671          0.0.0.0:0              LISTENING       1692
+  TCP    0.0.0.0:49672          0.0.0.0:0              LISTENING       2572
+  TCP    0.0.0.0:49675          0.0.0.0:0              LISTENING       1916
+  TCP    0.0.0.0:49676          0.0.0.0:0              LISTENING       668
+  TCP    0.0.0.0:49679          0.0.0.0:0              LISTENING       2916
+  TCP    0.0.0.0:49703          0.0.0.0:0              LISTENING       652
+  TCP    0.0.0.0:49721          0.0.0.0:0              LISTENING       2036
+  TCP    0.0.0.0:49830          0.0.0.0:0              LISTENING       3424
+  TCP    10.1.237.141:53        0.0.0.0:0              LISTENING       2036
+  TCP    10.1.237.141:139       0.0.0.0:0              LISTENING       4
+  TCP    127.0.0.1:53           0.0.0.0:0              LISTENING       2036
+  TCP    ==127.0.0.1:1433==         0.0.0.0:0              LISTENING       4228
+
+
+```
+
+
+
 ## Privilege Escalation 
 
 ## Flags  
