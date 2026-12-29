@@ -74,6 +74,10 @@ LDAP        10.1.219.178    389    DC01             $krb5tgs$23$*r.haggard$BUILD
 r.haggard:rubeushagrid
 ```
 
+
+### ForceChangePassword
+
+![](assets/Pasted%20image%2020261229114614.png)
 ## Initial Access 
 ## Privilege Escalation 
 ## Post Exploitation 
