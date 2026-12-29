@@ -162,6 +162,9 @@ SLINKY      10.1.219.178    445    DC01             [+] Created LNK file on the 
 
 ```
 
+
+**Sidenote:** I stuck here, because the responder never respond
+
 ## Privilege Escalation 
 ## Post Exploitation 
 ## Flags 
