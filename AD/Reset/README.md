@@ -50,7 +50,7 @@ SMB         10.113.181.188  445    HAYSTACK         Share           Permissions 
 SMB         10.113.181.188  445    HAYSTACK         -----           -----------     ------
 SMB         10.113.181.188  445    HAYSTACK         ADMIN$                          Remote Admin
 SMB         10.113.181.188  445    HAYSTACK         C$                              Default share
-SMB         10.113.181.188  445    HAYSTACK         Data            READ,WRITE      
+SMB         10.113.181.188  445    HAYSTACK         Data            `READ,WRITE`      
 SMB         10.113.181.188  445    HAYSTACK         IPC$            READ            Remote IPC
 SMB         10.113.181.188  445    HAYSTACK         NETLOGON                        Logon server share 
 SMB         10.113.181.188  445    HAYSTACK         SYSVOL                          Logon server share 

