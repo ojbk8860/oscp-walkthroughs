@@ -105,11 +105,41 @@ USER=h.potch
 PASS=NewPass123!
 ## Initial Access 
 
-### I did'nt find any  attack **vector** for now , And I looked back for the smb share files. 
+### I did'nt find any  attack **vector** for now , And I looked back for the smb share files. And I found there was an writable share.
 
 ```
+==smbmap -H $IP -u "$USER" -p "$PASS"==
 
+    ________  ___      ___  _______   ___      ___       __         _______
+   /"       )|"  \    /"  ||   _  "\ |"  \    /"  |     /""\       |   __ "\
+  (:   \___/  \   \  //   |(. |_)  :) \   \  //   |    /    \      (. |__) :)
+   \___  \    /\  \/.    ||:     \/   /\   \/.    |   /' /\  \     |:  ____/
+    __/  \   |: \.        |(|  _  \  |: \.        |  //  __'  \    (|  /
+   /" \   :) |.  \    /:  ||: |_)  :)|.  \    /:  | /   /  \   \  /|__/ \
+  (_______/  |___|\__/|___|(_______/ |___|\__/|___|(___/    \___)(_______)
+-----------------------------------------------------------------------------
+SMBMap - Samba Share Enumerator v1.10.7 | Shawn Evans - ShawnDEvans@gmail.com
+                     https://github.com/ShawnDEvans/smbmap
+
+[*] Detected 1 hosts serving SMB                                                                                                  
+[*] Established 1 SMB connections(s) and 1 authenticated session(s)                                                          
+                                                                                                                                        
+[+] IP: 10.1.219.178:445        Name: DC01.BUILDINGMAGIC.LOCAL  Status: Authenticated
+        Disk                                                    Permissions     Comment
+        ----                                                    -----------     -------
+        ADMIN$                                                  NO ACCESS       Remote Admin
+        C$                                                      NO ACCESS       Default share
+        File-Share                                              READ, WRITE     Central Repository of Building Magic's files.
+        IPC$                                                    READ ONLY       Remote IPC
+        NETLOGON                                                READ ONLY       Logon server share 
+        SYSVOL                                                  READ ONLY       Logon server share 
+[*] Closed 1 connections                                                                             
 ```
+
+### Responder Poison 
+
+
+
 ## Privilege Escalation 
 ## Post Exploitation 
 ## Flags 
