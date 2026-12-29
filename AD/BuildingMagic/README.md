@@ -50,6 +50,16 @@ IP=10.1.219.178
 USER=r.widdleton
 PASS=lilronron
 
+
+###  Through Bloodhound. There is an account is available for  kerbroasting 
+![](assets/Pasted%20image%2020261229112629.png)
+
+### kerbroasting
+
+```
+
+
+```
 ## Initial Access 
 ## Privilege Escalation 
 ## Post Exploitation 
