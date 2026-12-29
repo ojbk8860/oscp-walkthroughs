@@ -19,6 +19,10 @@ PASS=
 ## Post Exploitation 
 ## Privilege Escalation 
 
-## Flags 
-## Summary 
+## Flags  
+
+**Try youself**
+## Takeaway 
+
+
 ## References
