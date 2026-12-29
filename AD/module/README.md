@@ -15,8 +15,10 @@ PASS=
 ## Enumeration 
 
 ## Initial Access 
-## Privilege Escalation 
+
 ## Post Exploitation 
+## Privilege Escalation 
+
 ## Flags 
 ## Summary 
 ## References
