@@ -137,6 +137,37 @@ vil-WinRM* PS C:\Users\alice.wonderland\desktop> netstat -ano | findstr LISTENIN
 ```
 
 
+#### Test-NetConnection
+```
+*Evil-WinRM* PS C:\Users\alice.wonderland\Documents> Test-NetConnection 10.1.237.141 -Port 1433
+ 
+Warning: TCP connect to (10.1.237.141 : 1433) failed
+
+
+ComputerName           : 10.1.237.141
+RemoteAddress          : 10.1.237.141
+RemotePort             : 1433
+InterfaceAlias         :
+SourceAddress          :
+PingSucceeded          : True
+PingReplyDetails (RTT) : 0 ms
+TcpTestSucceeded       : False
+
+
+
+*Evil-WinRM* PS C:\Users\alice.wonderland\Documents> Test-NetConnection 127.0.0.1 -Port 1433
+
+
+ComputerName     : 127.0.0.1
+RemoteAddress    : 127.0.0.1
+RemotePort       : 1433
+InterfaceAlias   :
+SourceAddress    :
+TcpTestSucceeded : True
+
+```
+
+
 
 ## Privilege Escalation 
 

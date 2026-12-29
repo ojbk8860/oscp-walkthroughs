@@ -133,7 +133,8 @@ PIVOTING
 ├── 1. Ligolo-ng
 │   │
 │   ├── Kali - Proxy
-│   │   sudo ligolo-proxy -selfcert -laddr 0.0.0.0:11601 -api-laddr 127.0.0.1:9090
+│   │   sudo ligolo-proxy -selfcert -laddr 0.0.0.0:11601 -api-laddr 127.0.0.1:9090    # 这是开始控制台
+    listener_add --addr 127.0.0.1:1433 --to 127.0.0.1:1433 --tcp  # 这是 加多一个东西，的机器智能对127.0.0.2
 │   │
 │   ├── Windows - Agent
 │   │   .\agent.exe -connect 192.168.45.152:11601 -ignore-cert
