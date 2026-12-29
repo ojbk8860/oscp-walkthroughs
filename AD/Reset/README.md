@@ -123,8 +123,23 @@ Mode                LastWriteTime         Length Name
 
 
 ```
-## Privilege Escalation 
+
 ## Post Exploitation 
+
+#### Emulate with Bloodhound
+
+##### AS-Rep
+![](assets/Pasted%20image%2020261229174058.png)
+
+##### Kerbroasting
+
+
+![](assets/Pasted%20image%2020261229174244.png)
+## Privilege Escalation 
+
+
+
+
 ## Flags 
 ## Summary 
 ## References
