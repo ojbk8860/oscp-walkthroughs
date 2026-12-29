@@ -104,6 +104,12 @@ IP=10.1.219.178
 USER=h.potch
 PASS=NewPass123!
 ## Initial Access 
+
+### I did'nt find any  attack **vector** for now , And I looked back for the smb share files. 
+
+```
+
+```
 ## Privilege Escalation 
 ## Post Exploitation 
 ## Flags 
