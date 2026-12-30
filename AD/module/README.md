@@ -99,7 +99,7 @@ PASS='NewPass123!'
 
 ## Post Exploitation 
 
-#### Find Pivot Listening Port 1433 MSSQL
+#### Found Pivot Listening Port 1433 MSSQL
 
 ```
 vil-WinRM* PS C:\Users\alice.wonderland\desktop> netstat -ano | findstr LISTENING
@@ -137,7 +137,7 @@ vil-WinRM* PS C:\Users\alice.wonderland\desktop> netstat -ano | findstr LISTENIN
 ```
 
 
-#### Test-NetConnection
+#### Test-NetConnection: only 127.0.0.1 can access the port
 ```
 *Evil-WinRM* PS C:\Users\alice.wonderland\Documents> Test-NetConnection 10.1.237.141 -Port 1433
  
@@ -167,8 +167,13 @@ TcpTestSucceeded : True
 
 ```
 
+### Pivot the port with Chaesel
 
+#### 
 
+```
+
+```
 ## Privilege Escalation 
 
 ## Flags  
