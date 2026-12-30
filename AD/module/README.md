@@ -86,10 +86,7 @@ CHANGE-P... 10.1.237.141    445    DC01             [+] Successfully changed pas
 
 ```
 
-DOMAIN=hack.smarter
-IP=10.1.237.141
-USER=Alice.wonderland
-PASS='NewPass123!'
+
 
 #### Get the remote privilege
 
@@ -243,6 +240,11 @@ NULL
 SQL (HACK\alice.wonderland  dbo@master)> 
 
 ```
+
+DOMAIN=hack.smarter
+IP=10.1.237.141
+USER=Alice.wonderland
+PASS='NewPass123!'
 
 ## Privilege Escalation 
 
