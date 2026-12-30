@@ -1706,6 +1706,8 @@ smbmap -H $IP -u $USER -p "$PASS" -r $SHARE
 
 smbclient -L //$IP -N                          # （交互式，类似 ftp）                        
 smbclient -L //$IP -U "$USER"
+mbclient -L //$IP -U "$USER%$PASS"
+
 smbclient //$IP/$SHARE -U "$USER"              #  交互不能发带 -L 
 smbclient //$IP/$SHARE -U "$USER%$PASS" 
 smbclient //$IP/$SHARE -U "$USER" -c 'recurse ON;prompt OFF;mget *'

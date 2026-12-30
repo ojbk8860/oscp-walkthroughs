@@ -167,6 +167,13 @@ DOMAIN=orion.local
 IP=10.0.0.5
 USER=b.williams
 PASS=williams123
+
+#### BloodHound and search for As-rep and Kerbroasting
+
+```
+
+```
+
 ## Initial Access 
 
 ## Post Exploitation 
