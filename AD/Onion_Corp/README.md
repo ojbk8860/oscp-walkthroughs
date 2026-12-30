@@ -99,6 +99,31 @@ SMBMap - Samba Share Enumerator v1.10.7 | Shawn Evans - ShawnDEvans@gmail.com
 
 ##### Nothing in  IPC$
 
+#### Get some information from the Uploads share file
+
+```
+ get README.txt -
+Orion Corp - Public Upload Share
+=================================
+
+This share is provided for staff to drop files for the IT department
+(scanned documents, logs, screenshots, driver files, etc.).
+
+GUIDELINES
+----------
+- Files placed here are collected and processed by IT daily.
+- Do NOT store sensitive or personal data in this folder.
+- Files older than 30 days are automatically removed.
+- For urgent requests, contact the helpdesk: helpdesk@orion.local
+
+Thank you,
+Orion Corp IT Operationsgetting file \README.txt of size 509 as - (0.4 KiloBytes/sec) (average 0.4 KiloBytes/sec)
+smb: \> 
+
+```
+
+#### Since it's writable, I am trying to NTML_Theft.py it
+
 
 
 ## Initial Access 
