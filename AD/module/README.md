@@ -14,6 +14,18 @@ PASS=
 
 ## Enumeration 
 
+#### Nmap
+
+```
+PORT     STATE SERVICE
+22/tcp   open  ssh
+8080/tcp open  http-proxy
+```
+
+#### Web Jenkins (admin:admin)
+![](assets/Pasted%20image%2020261231213314.png)
+
+
 ## Initial Access 
 
 ## Post Exploitation 
