@@ -68,9 +68,22 @@ root@ip-10-1-242-197:/var/lib/jenkins#
 
 ```
 
-#### I skipped part of it, and 
+#### I skipped part of it, and start from here. 
 ![](assets/Pasted%20image%2020261231223128.png)
 
+```
+SERVICE PRINCIPAL : Brandon_Boyd/
+AES-256 HASH : f9754c5288b844eb86054695b2c12b93716f57c41d26325c1a994e12bbbeff52
+```
+
+
+%%
+DOMAIN=anomaly.hsm
+IP=10.1.170.236
+USER=Brandon_Boyd
+PASS=
+HASH='f9754c5288b844eb86054695b2c12b93716f57c41d26325c1a994e12bbbeff52'
+%%
 ## Post Exploitation 
 ## Privilege Escalation 
 
