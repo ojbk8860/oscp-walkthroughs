@@ -68,6 +68,9 @@ root@ip-10-1-242-197:/var/lib/jenkins#
 
 ```
 
+#### I skipped part of it, and 
+![](assets/Pasted%20image%2020261231223128.png)
+
 ## Post Exploitation 
 ## Privilege Escalation 
 
