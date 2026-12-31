@@ -76,6 +76,7 @@ SERVICE PRINCIPAL : Brandon_Boyd/
 AES-256 HASH : f9754c5288b844eb86054695b2c12b93716f57c41d26325c1a994e12bbbeff52
 ```
 
+#### I don't choose to finish this lab. I think it's out of the scope
 
 %%
 DOMAIN=anomaly.hsm
