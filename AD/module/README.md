@@ -25,8 +25,12 @@ PORT     STATE SERVICE
 #### Web Jenkins (admin:admin)
 ![](assets/Pasted%20image%2020261231213314.png)
 
+#### Search "jenkins reverse console script" from google, and we can get some code about the revese shell
 
+![](assets/Pasted%20image%2020261231215830.png)
 ## Initial Access 
+
+
 
 ## Post Exploitation 
 ## Privilege Escalation 
