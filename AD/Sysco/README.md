@@ -220,10 +220,31 @@ Session completed.
 ![](assets/Pasted%20image%2020270101135538.png)
 ## Initial Access 
 
-
-
 ## Post Exploitation 
+#### Hidden credential finding
+
+![](assets/Pasted%20image%2020270101140353.png)
+
+#### Password spraying
+![](assets/Pasted%20image%2020270101140518.png)
+
+```
+greg.shields:5y5coSmarter2025!!!
+```
+
+%%
+DOMAIN=SYSCO.LOCAL
+IP=10.1.197.113
+USER=greg.shields
+PASS='5y5coSmarter2025!!!'
+%%
+
 ## Privilege Escalation 
+
+#### Found the WriteOwner to the policy
+
+![](assets/Pasted%20image%2020270101140816.png)
+
 
 ## Flags  
 
