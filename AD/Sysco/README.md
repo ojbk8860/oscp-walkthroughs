@@ -241,7 +241,7 @@ PASS='5y5coSmarter2025!!!'
 
 ## Privilege Escalation 
 
-#### Found the WriteOwner to the policy
+#### Found the GenericAll and extra to the Default Domain policy
 
 ![](assets/Pasted%20image%2020270101140816.png)
 
