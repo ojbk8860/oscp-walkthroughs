@@ -180,6 +180,25 @@ SMB         10.1.197.113    445    DC01             greg.shields                
 
 ```
 
+#### I tried bloodhound but didn't find any **privilege**. But ferbuster the web server, I found some interesting directory
+
+![](assets/Pasted%20image%2020270101134233.png)
+
+#### Try jack.dowland:musicman1 to login in . Because he is Helpdesk Tier 1 from the description above
+
+![](assets/Pasted%20image%2020270101134613.png)
+
+#### From the email and the attachment, I found the credentials 
+```
+lainey.moore:$1$mERr$isugnYiHsjHT.i.tc2GDY
+```
+
+%%
+DOMAIN=SYSCO.LOCAL
+IP=10.1.197.113
+USER=lainey.moore
+PASS='$1$mERr$isugnYiHsjHT.i.tc2GDY'
+%%
 
 ## Initial Access 
 
