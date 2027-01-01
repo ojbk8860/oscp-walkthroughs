@@ -162,6 +162,25 @@ IP=10.1.197.113
 USER=jack.dowland
 PASS=musicman1
 %%
+#### User Emulate
+
+```
+nxc smb "$IP" -u "$USER" -p "$PASS" --users                                                
+SMB         10.1.197.113    445    DC01             [*] Windows Server 2022 Build 20348 x64 (name:DC01) (domain:SYSCO.LOCAL) (signing:True) (SMBv1:None) (Null Auth:True)
+SMB         10.1.197.113    445    DC01             [+] SYSCO.LOCAL\jack.dowland:musicman1 
+SMB         10.1.197.113    445    DC01             [-] Provided Neo4J credentials (neo4j:bloodhoundcommunityedition) are not valid.
+
+^CSMB         10.1.197.113    445    DC01             -Username-                    -Last PW Set-       -BadPW- -Description-                                               
+SMB         10.1.197.113    445    DC01             Administrator                 2025-10-18 02:57:08 0       Built-in account for administering the computer/domain 
+SMB         10.1.197.113    445    DC01             Guest                         <never>             0       Built-in account for guest access to the computer/domain 
+SMB         10.1.197.113    445    DC01             krbtgt                        2025-10-18 04:20:44 0       Key Distribution Center Service Account 
+SMB         10.1.197.113    445    DC01             jack.dowland                  2025-10-18 04:48:47 0       Helpdesk Tier 1 
+SMB         10.1.197.113    445    DC01             lainey.moore                  2025-10-18 04:50:14 0       System Engineer 
+SMB         10.1.197.113    445    DC01             greg.shields                  2025-10-18 04:51:59 0       System Administrator 
+
+```
+
+
 ## Initial Access 
 
 ## Post Exploitation 
