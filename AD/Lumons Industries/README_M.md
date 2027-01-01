@@ -203,6 +203,17 @@ Session completed.
 ![](assets/Pasted%20image%2020270101201935.png)
 
 ![](assets/Pasted%20image%2020270101201747.png)
+
+#### Command injection
+
+![](assets/Pasted%20image%2020270101202502.png)
+
+#### From BH, we know this account can pivot lots of account 
+![](assets/Pasted%20image%2020270101202632.png)
+
+#### And the mark account get ldaps admin prelivege
+![](assets/Pasted%20image%2020270101202756.png)
+
 ## Post Exploitation 
 ## Privilege Escalation 
 
