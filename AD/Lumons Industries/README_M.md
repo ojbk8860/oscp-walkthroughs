@@ -126,6 +126,40 @@ SMB         10.1.39.80      445    DC01             srodriguez                  
 SMB         10.1.39.80      445    DC01             emoore                        2025-11-07 01:29:10 0   
 ```
 
+#### After a few tries for the domain machine. I didn't find any initial point. Now I try the Intranet machine smb or domain
+
+####
+
+%%
+DOMAIN=lumons.hacksmarter
+IP=10.1.78.105
+USER=hellyr
+PASS='H3lenaR!2025'
+%%
+
+```
+DOMAIN=lumons.hacksmarter
+IP=10.1.78.105
+USER=hellyr
+PASS='H3lenaR!2025'
+                                                                                                                                                            
+┌──(kali㉿kali)-[~/git/oscp-walkthroughs/AD/Lumons Industries]
+└─$ nxc smb $IP -u "$USER" -p "$PASS" --shares
+SMB         10.1.78.105     445    INTRANET         [*] Windows 11 / Server 2025 Build 26100 x64 (name:INTRANET) (domain:lumons.hacksmarter) (signing:False) (SMBv1:None)
+SMB         10.1.78.105     445    INTRANET         [+] lumons.hacksmarter\hellyr:H3lenaR!2025 
+SMB         10.1.78.105     445    INTRANET         [-] Provided Neo4J credentials (neo4j:bloodhoundcommunityedition) are not valid.
+SMB         10.1.78.105     445    INTRANET         [*] Enumerated shares
+SMB         10.1.78.105     445    INTRANET         Share           Permissions     Remark
+SMB         10.1.78.105     445    INTRANET         -----           -----------     ------
+SMB         10.1.78.105     445    INTRANET         ADMIN$                          Remote Admin
+SMB         10.1.78.105     445    INTRANET         C$                              Default share
+SMB         10.1.78.105     445    INTRANET         IPC$            READ            Remote IPC
+SMB         10.1.78.105     445    INTRANET         MDRepo          READ,WRITE      
+                                                                                                                                                            
+┌──(kali㉿kali)-[~/git/oscp-walkthroughs/AD/Lumons Industries]
+└─$ 
+
+```
 ## Enumeration 
 
 ## Initial Access 
