@@ -18,6 +18,8 @@ IP=10.1.39.80
 USER=hellyr
 PASS='H3lenaR!2025'
 %%
+
+## Enumeration 
 ### Members of Microdata hit my eyes
 
 ![](assets/Pasted%20image%2020270101172600.png)
@@ -160,9 +162,13 @@ SMB         10.1.78.105     445    INTRANET         MDRepo          READ,WRITE
 └─$ 
 
 ```
-## Enumeration 
+
 
 ## Initial Access 
+
+#### Exploit the writable
+
+
 
 ## Post Exploitation 
 ## Privilege Escalation 
