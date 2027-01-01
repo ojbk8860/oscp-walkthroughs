@@ -8,10 +8,10 @@ Disclaimer: This writeup is for my personal learning record only. Please kindly 
 
 
 %%
-DOMAIN=
-IP=
-USER=
-PASS=
+DOMAIN=hacksmarter.local
+IP=10.1.206.165
+USER=faraday
+PASS=hacksmarter123
 %%
 
 #### Starting Credentials
@@ -21,6 +21,36 @@ faraday:hacksmarter123
 ```
 ## Enumeration 
 
+#### Users emulate
+
+```
+ nxc smb "$IP" -u "$USER" -p "$PASS" --users 
+SMB         10.1.206.165    445    DC01             [*] Windows Server 2022 Build 20348 x64 (name:DC01) (domain:hacksmarter.local) (signing:True) (SMBv1:None) (Null Auth:True)                                                                                                                                         
+SMB         10.1.206.165    445    DC01             [+] hacksmarter.local\faraday:hacksmarter123 
+SMB         10.1.206.165    445    DC01             [-] Neo4J does not seem to be available on bolt://127.0.0.1:7687.
+SMB         10.1.206.165    445    DC01             -Username-                    -Last PW Set-       -BadPW- -Description-                                                                                                                                                                                             
+SMB         10.1.206.165    445    DC01             Administrator                 2025-09-18 22:40:20 0       Built-in account for administering the computer/domain                                                                                                                                                    
+SMB         10.1.206.165    445    DC01             Guest                         <never>             0       Built-in account for guest access to the computer/domain                                                                                                                                                  
+SMB         10.1.206.165    445    DC01             krbtgt                        2025-09-21 02:51:44 0       Key Distribution Center Service Account 
+SMB         10.1.206.165    445    DC01             Goro                          2025-09-21 15:00:31 0       Loyal to a fault 
+SMB         10.1.206.165    445    DC01             alt.svc                       2025-09-21 15:07:42 0       Trapped for eternity 
+SMB         10.1.206.165    445    DC01             Yorinobu                      2025-09-21 15:12:44 0        
+SMB         10.1.206.165    445    DC01             Hanako                        2025-09-21 14:59:03 0       Waiting at embers 
+SMB         10.1.206.165    445    DC01             Faraday                       2025-09-21 15:06:45 0        
+SMB         10.1.206.165    445    DC01             Smasher                       2025-09-21 15:01:20 0        
+SMB         10.1.206.165    445    DC01             Soulkiller.svc                2025-09-21 15:30:13 0       Certificate managment for soulkiller AI 
+SMB         10.1.206.165    445    DC01             Hellman                       2025-09-21 15:04:19 0        
+SMB         10.1.206.165    445    DC01             kei.svc                       2025-09-21 15:05:16 0       Trapped for eternity 
+SMB         10.1.206.165    445    DC01             Silverhand.svc                2025-09-21 15:03:10 0       Trapped for eternity 
+SMB         10.1.206.165    445    DC01             Oda                           2025-09-21 15:02:14 0        
+SMB         10.1.206.165    445    DC01             the_emperor                   2025-11-06 17:19:03 0        
+SMB         10.1.206.165    445    DC01             [*] Enumerated 15 local users: HACKSMARTER
+
+```
+
+#### Kerbroasting
+
+![](assets/Pasted%20image%2020270101155331.png)
 ## Initial Access 
 
 ## Post Exploitation 
