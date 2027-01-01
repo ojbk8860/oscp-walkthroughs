@@ -178,5 +178,9 @@ SMB         10.1.78.105     445    INTRANET         MDRepo          READ,WRITE
 **Try youself**
 ## Takeaway 
 
+#### Only this kind of file work
+
+![](assets/Pasted%20image%2020270101201230.png)
+
 
 ## References
